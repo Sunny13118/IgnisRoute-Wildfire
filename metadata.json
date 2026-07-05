@@ -1,0 +1,6 @@
+{
+  "name": "IgnisRoute Wildfire Evacuation Planner",
+  "description": "A GPU-accelerated spatial analytics and dynamic evacuation routing platform that models fire spread risk and computes safe pathways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
